@@ -1,0 +1,2 @@
+# Cauvery_Water_Derived_Spatial_Transformations_Signed_River_Network_DAG_-and_Time-Series_Analysis
+Cauvery_River_Basin_Hydrological_Surface_Water_Analysis (2023–2026)_Telemetry-Derived_Spatial_Transformations_Signed River_Network DAG_ and_Time-Series_Analysis_of_KRS_and_Mettur Dams.ipynb
